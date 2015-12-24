@@ -1,1 +1,1 @@
-# Coding Styles
+# [Coding Styles](https://github.com/yglin/spirit99/wiki/Coding-Styles)
