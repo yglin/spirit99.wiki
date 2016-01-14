@@ -1,4 +1,4 @@
-# Feature Requests
+# User Stories
 * Show spirits on map, spirits = posts, goods, services, items, events, people, ...blahblah...
   * Get station's portal data from station
   * Get spirit's meta data from portal data
