@@ -4,7 +4,7 @@
   * Get spirit's meta data from portal data
   * Get spirit's CRUD urls
   * Query spirits
-  * Show spirits as markers
+  * Show spirits as markers on the map
 * Spirits data comes from different stations(logically, a server).
 * Spirits are visually categorized by marker icons.
 * Can tag spirits, station-wide tags.
