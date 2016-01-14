@@ -2,13 +2,18 @@
 Stands for posts, goods, services, items, events, people, ...blahblah..., any thing that can have location.
 
 ## Properties
-| property key | required |  type  |                    description                    | default value |
-|:------------:|:--------:|:------:|:-------------------------------------------------:|:-------------:|
-|      id      |     *    | string |             id of the spirit instance             |      none     |
-|     title    |     *    | string |               Readable title or name              |      none     |
-|   category   |          | string | Category id which this spirit instance belongs to |      none     |
+| property key | required |   type   |                       description                       | default value |
+|:------------:|:--------:|:--------:|:-------------------------------------------------------:|:-------------:|
+|      id      |     *    |  string  |                id of the spirit instance                |      none     |
+|     title    |     *    |  string  |                  Readable title or name                 |      none     |
+|   thumbnail  |          |    url   |            Url points to the thumbnail image            |      none     |
+|   latitude   |     *    |   float  |             latitude coordinate of location             |      none     |
+|   longitude  |     *    |   float  |             longitude coordinate of location            |      none     |
+|   startTime  |          | datetime | Start time for event spirit, otherwise it's create time |      none     |
+|    endTime   |          | datetime |                End time for event spirit                |      none     |
+|   category   |          |  string  |    Category id which this spirit instance belongs to    |      none     |
 
-# Spirit Meta
+# Spirit Portal
 Used to instruct how to access, view, manipulate, or navigate spirits.
 
 ## Properties
@@ -22,7 +27,6 @@ Used to instruct how to access, view, manipulate, or navigate spirits.
 |   updateUrl  |          |   url  | If given, will use this url for Update instead of restUrl |      none     |
 |   deleteUrl  |          |   url  | If given, will use this url for DELETE instead of restUrl |      none     |
 |  categories  |          |  array |                 Array of category objects                 |      none     |
-|   thumbnail  |          |  html  |              Thumbnail view template                      |      none     |
 
 # Station
 ## Properties
