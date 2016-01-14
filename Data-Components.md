@@ -28,5 +28,24 @@ Used to instruct how to access, view, manipulate, or navigate spirits.
 |   deleteUrl  |          |   url  | If given, will use this url for DELETE instead of restUrl |      none     |
 |  categories  |          |  array |                 Array of category objects                 |      none     |
 
+# Category
+Used to categorize spirit instances(of a single spirit).
+
+## Properties
+| property key | required |  type  |          description         | default value |
+|:------------:|:--------:|:------:|:----------------------------:|:-------------:|
+|      id      |     *    | string |          Category id         |      none     |
+|     title    |     *    | string |        Category title        |      none     |
+|  iconObject  |          | object | [A google-map-api icon object](https://developers.google.com/maps/documentation/javascript/reference#Icon) |      none     |
+ 
 # Station
 ## Properties
+|  property key | required |    type    |                       description                       | default value |
+|:-------------:|:--------:|:----------:|:-------------------------------------------------------:|:-------------:|
+|   portalUrl   |     *    |     url    |           Url to get station's data, as below           |      none     |
+|       id      |     *    |   string   |                        Station id                       |      none     |
+|     title     |     *    |   string   |                   Station title / name                  |      none     |
+|    logoUrl    |          |     url    |              Url to image as station's logo             |      none     |
+|     intro     |          | string/url | Introduction text or url to station's introduction page |      none     |
+|    soundFX    |          |    array   |                Array of sound-fx objects                |      none     |
+| spiritPortals |     *    |    array   |                 Array of spirit portals                 |      none     |
