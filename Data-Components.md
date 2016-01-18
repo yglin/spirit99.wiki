@@ -24,7 +24,7 @@ Used to instruct how to access, view, manipulate, or navigate spirits.
 | queryUrl | * | url | Use this url to ajax-query spirits within map area | none |
 | createUrl | * | url | Redirect to this url for creating new spirit | none |
 | viewUrl | * | url | Redirect to this url for viewing spirit's details | none |
-| categories |  | array | Array of [category objects](https://github.com/yglin/spirit99/wiki/Data-Components/#category) | none |
+| categories |  | array | Array of [category objects](#category) | none |
 
 # Category
 Used to categorize spirit instances(of a single spirit).
@@ -46,4 +46,4 @@ Used to categorize spirit instances(of a single spirit).
 |    logoUrl    |          |     url    |              Url to image as station's logo             |      none     |
 |     intro     |          | string/url | Introduction text or url to station's introduction page |      none     |
 |    soundFX    |          |    array   |                Array of sound-fx objects                |      none     |
-| spiritPortals |     *    |    array   |                 Array of [spirit portals](https://github.com/yglin/spirit99/wiki/Data-Components/#spirit-portal)                 |      none     |
+| spiritPortals |     *    |    array   |                 Array of [spirit portals](#spirit-portal)                 |      none     |
