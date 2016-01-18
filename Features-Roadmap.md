@@ -1,4 +1,6 @@
 # User Stories
+* Create a new station with options below
+  * Can preview fake-generated spirits on current map area.
 * Show spirits on map, spirits = posts, goods, services, items, events, people, ...blahblah...
   * Get station's portal data from station
   * Get spirit's meta data from portal data
