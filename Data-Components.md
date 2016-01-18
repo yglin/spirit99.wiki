@@ -11,7 +11,7 @@ Stands for posts, goods, services, items, events, people, ...blahblah..., any th
 |   longitude  |     *    |   float  |             longitude coordinate of location            |      none     |
 |   startTime  |          | datetime | Start time for event spirit, otherwise it's create time |      none     |
 |    endTime   |          | datetime |                End time for event spirit                |      none     |
-|   category   |          |  string  |    Category id which this spirit instance belongs to    |      none     |
+|   category   |          |  string  |    [Category](#category) id which this spirit instance belongs to    |      none     |
 
 # Spirit Portal
 Used to instruct how to access, view, manipulate, or navigate spirits.
