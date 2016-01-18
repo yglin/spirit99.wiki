@@ -17,16 +17,14 @@ Stands for posts, goods, services, items, events, people, ...blahblah..., any th
 Used to instruct how to access, view, manipulate, or navigate spirits.
 
 ## Properties
-| key | required |  type  |                        description                        | default value |
-|:------------:|:--------:|:------:|:---------------------------------------------------------:|:-------------:|
-|      id      |     *    | string |                      id of the spirit                     |      none     |
-|     title    |     *    | string |            Readable title or name of the spirit           |      none     |
-|    restUrl   |          |   url  |        A RESTful url used to CRUD data with server        |      none     |
-|   createUrl  |          |   url  | If given, will use this url for CREATE instead of restUrl |      none     |
-|    readUrl   |          |   url  |  If given, will use this url for READ instead of restUrl  |      none     |
-|   updateUrl  |          |   url  | If given, will use this url for Update instead of restUrl |      none     |
-|   deleteUrl  |          |   url  | If given, will use this url for DELETE instead of restUrl |      none     |
-|  categories  |          |  array |                 Array of category objects                 |      none     |
+| key | required | type | description | default value |
+|:----------:|:--------:|:------:|:--------------------------------------------------:|:-------------:|
+| id | * | string | id of the spirit | none |
+| title | * | string | Readable title or name of the spirit | none |
+| queryUrl | * | url | Use this url to ajax-query spirits within map area | none |
+| createUrl | * | url | Redirect to this url for creating new spirit | none |
+| viewUrl | * | url | Redirect to this url for viewing spirit's details | none |
+| categories |  | array | Array of [category objects](https://github.com/yglin/spirit99/wiki/Data-Components/#category) | none |
 
 # Category
 Used to categorize spirit instances(of a single spirit).
@@ -48,4 +46,4 @@ Used to categorize spirit instances(of a single spirit).
 |    logoUrl    |          |     url    |              Url to image as station's logo             |      none     |
 |     intro     |          | string/url | Introduction text or url to station's introduction page |      none     |
 |    soundFX    |          |    array   |                Array of sound-fx objects                |      none     |
-| spiritPortals |     *    |    array   |                 Array of spirit portals                 |      none     |
+| spiritPortals |     *    |    array   |                 Array of [spirit portals](https://github.com/yglin/spirit99/wiki/Data-Components/#spirit-portal)                 |      none     |
